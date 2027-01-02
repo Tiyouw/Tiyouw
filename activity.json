@@ -1,0 +1,35 @@
+{
+  "updated": "2027-01-02",
+  "year": 2027,
+  "total": 3,
+  "commits": 0,
+  "prs": 3,
+  "issues": 0,
+  "reviews": 0,
+  "private": 0,
+  "current": 12,
+  "longest": 20,
+  "allTime": 2796,
+  "topLangs": [
+    {
+      "name": "TypeScript",
+      "pct": 45.26680976054783
+    },
+    {
+      "name": "JavaScript",
+      "pct": 18.962563205696917
+    },
+    {
+      "name": "HTML",
+      "pct": 12.2954240737526
+    },
+    {
+      "name": "PHP",
+      "pct": 8.97857931691678
+    },
+    {
+      "name": "Blade",
+      "pct": 7.602343366218148
+    }
+  ]
+}
